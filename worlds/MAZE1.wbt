@@ -1,0 +1,334 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5867349054122082 0.5867348244655318 0.5581078717688264 2.123504098705251
+  position 0.2991436305390241 0.4357335986603011 3.1378504461721897
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 -0.01 0
+  floorSize 1.2 1.2
+  floorTileSize 0.3 0.3
+}
+E-puck {
+  hidden position_0_0 10326.588610077515
+  hidden position_0_1 11826.819520799616
+  hidden linearVelocity_0 -0.003801327042058383 -0.00011065634075544696 -0.00445096928902116
+  hidden angularVelocity_0 -0.0069756908130965455 -0.2685128932948593 -0.006693490178667848
+  hidden translation_1 0 0.025999999999999922 0.02
+  hidden rotation_1 0 -1 0 2.9680349257250547
+  hidden linearVelocity_1 -0.003616355272479472 -0.0004130585868904605 0.0026498373469474356
+  hidden angularVelocity_1 2.591394830332236 -0.18376832856931838 -0.5793839854274905
+  hidden translation_2 0 -0.025999999999999933 0.02
+  hidden rotation_2 0 1 0 1.8647726876341801
+  hidden linearVelocity_2 -0.0065925141605428 0.00011117905792252256 -0.010931855074189811
+  hidden angularVelocity_2 2.8481370681773144 -0.17489143178304606 -0.6355593191812434
+  translation -0.1612409145904964 0.23293542477744023 0.0036841208056115436
+  rotation -0.09896947006900347 0.11067782204957237 -0.9889163077331793 1.5515253126130364
+}
+Solid {
+  translation -0.41 -0.5 0
+  children [
+    Wall {
+      translation -0.05 -0.03 0
+      size 0.012 0.16 0.05
+    }
+    Wall {
+      translation 0.1 -0.03 0
+      name "wall(1)"
+      size 0.012 0.16 0.05
+    }
+  ]
+}
+Solid {
+  translation 0.25 0.0999997 0
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Wall {
+      translation 0.04 -0.12 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(11)"
+}
+Solid {
+  translation 0.17 0.42 0
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Wall {
+      translation 0.02 -0.06 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(13)"
+}
+Solid {
+  translation 0.3 0.29 0
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Wall {
+      translation 0 0.22 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(21)"
+}
+Solid {
+  translation -0.46 0.19 0
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Wall {
+      translation 0.1 -0.02 0
+      size 0.012 0.3 0.05
+    }
+  ]
+  name "solid(23)"
+}
+Solid {
+  translation -0.46 -0.11 0
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Wall {
+      translation 0.1 -0.09 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(25)"
+}
+Solid {
+  translation 0.16 0.34 0
+  rotation 0 0 1 4.38702e-06
+  children [
+    Wall {
+      translation 0 0.18 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(2)"
+}
+Solid {
+  translation 0.01 0.14 0
+  rotation 0 0 1 4.38702e-06
+  children [
+    Wall {
+      translation 0 0.07 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(22)"
+}
+Solid {
+  translation 0.1 0.14 0
+  rotation 0 0 1 4.38702e-06
+  children [
+    Wall {
+      translation 0.05 0.07 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(20)"
+}
+Solid {
+  translation -7.4579e-07 0.51 0
+  rotation 0 0 1 4.38702e-06
+  children [
+    Wall {
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(14)"
+}
+Solid {
+  translation -0.44 0.49 0
+  rotation 0 0 1 4.38702e-06
+  children [
+    Wall {
+      translation 0 0.02 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(16)"
+}
+Solid {
+  translation -0.45 -0.27 0
+  children [
+    Wall {
+      translation -0.01 -0.13 0
+      size 0.012 0.5 0.05
+    }
+    Wall {
+      translation 0.15 0.04 0
+      name "wall(1)"
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(9)"
+}
+Solid {
+  translation -0.01 -0.16 0
+  children [
+    Wall {
+      translation 0 -0.07 0
+      size 0.012 0.15 0.05
+    }
+    Wall {
+      translation 0.16 -0.22 0
+      name "wall(1)"
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(5)"
+}
+Solid {
+  translation 0.2 -0.06 0
+  children [
+    Wall {
+      translation 0.1 -0.02 0
+      size 0.012 0.15 0.05
+    }
+  ]
+  name "solid(6)"
+}
+Solid {
+  translation 0.3 -0.03 0
+  children [
+    Wall {
+      translation 0.15 0.03 0
+      size 0.012 1.2 0.05
+    }
+  ]
+  name "solid(17)"
+}
+Solid {
+  translation 0.26 0.16 0
+  children [
+    Wall {
+      translation 0.04 0.13 0
+      size 0.017 0.3 0.05
+    }
+  ]
+  name "solid(12)"
+}
+Solid {
+  translation -0.14 0.14 0
+  children [
+    Wall {
+      translation 0 0.15 0
+      size 0.012 0.3 0.05
+    }
+  ]
+  name "solid(18)"
+}
+Solid {
+  translation -0.39 0.04 0
+  children [
+    Wall {
+      translation -0.06 0.1 0
+      size 0.012 0.3 0.05
+    }
+    Wall {
+      translation 0.1 0.1 0
+      name "wall(1)"
+      size 0.012 0.3 0.05
+    }
+  ]
+  name "solid(26)"
+}
+Solid {
+  translation -0.1 -0.3 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0 0.05 0
+      name "wall(1)"
+      size 0.012 0.3 0.05
+    }
+    Wall {
+      translation 0 -0.4 0
+      name "wall(2)"
+      size 0.012 0.3 0.05
+    }
+    Wall {
+      translation 0.15 -0.25 0
+      name "wall(3)"
+      size 0.012 0.32 0.05
+    }
+  ]
+  name "solid(1)"
+}
+Solid {
+  translation -0.05 -0.45 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      size 0.012 0.2 0.05
+    }
+  ]
+  name "solid(3)"
+}
+Solid {
+  translation -0.00999944 -0.45 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0 0.06 0
+      size 0.012 0.46 0.05
+    }
+  ]
+  name "solid(4)"
+}
+Solid {
+  translation 0.129999 -0.00999944 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0 0.05 0
+      size 0.012 0.45 0.05
+    }
+  ]
+  name "solid(7)"
+}
+Solid {
+  translation 0.099999 0.09 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0.05 0.1 0
+      size 0.012 0.3 0.05
+    }
+  ]
+  name "solid(19)"
+}
+Solid {
+  translation -0.100001 0.29 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0.15 0.12 0
+      size 0.012 0.45 0.05
+    }
+  ]
+  name "solid(15)"
+}
+Solid {
+  translation -0.190001 -0.16 0
+  rotation 0 0 1 1.5708
+  children [
+    Wall {
+      translation 0 0.18 0
+      size 0.012 0.45 0.05
+    }
+  ]
+  name "solid(8)"
+}
